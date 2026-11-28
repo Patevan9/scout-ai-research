@@ -85,7 +85,8 @@
   /* Sections */
   .sec { padding: 96px 0; border-top: 1px solid var(--line); }
   .sec.alt { background: var(--bg2); }
-  .cards { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .cards { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  @media (max-width: 1100px) { .cards { grid-template-columns: repeat(2, 1fr); } }
   .cards li { padding: 22px; border-radius: 16px; background: var(--card); border: 1px solid var(--line); }
   .cards strong { display: block; font-size: 1.2rem; margin-bottom: 6px; }
   .cards span { color: var(--muted); font-size: 1rem; display: block; }
@@ -229,12 +230,15 @@
       <li><div class="ico"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="4" cy="15" r="1.8"/><circle cx="8" cy="13" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="16" cy="10" r="1.8"/><circle cx="20" cy="9" r="1.8"/></svg></div><strong>3-hour dot chart</strong><span>See where you have been, plus minutes since the last reading and the change, like +2 or -5.</span></li>
       <li><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="7"/><path d="M9 2h6M9 22h6"/></svg></div><strong>Your own watch face</strong><span>Free with the app: 10 backgrounds, 8 text colors and 4 spots you can change.</span></li>
       <li><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M9 12h6M12 9v6"/></svg></div><strong>On any watch face</strong><span>Add your glucose to other watch faces that support complications, like many Samsung faces.</span></li>
+      <li><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12h2l1.5-3 2 6 1.5-3h1"/></svg></div><strong>ClearBG Tile</strong><span>Swipe to the ClearBG Tile to see your glucose without changing watch faces.</span></li>
+      <li><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="2"/><circle cx="15" cy="17" r="2"/></svg></div><strong>Your own limits</strong><span>Set the low and high numbers that are right for you.</span></li>
     </ul>
     <div class="colors" aria-label="What the colors mean">
       <div class="g"><b>In range</b><span>Green: 70 to 180 mg/dL</span></div>
       <div class="y"><b>HIGH</b><span>Yellow: over 180 mg/dL</span></div>
       <div class="r"><b>LOW</b><span>Red: under 70 mg/dL</span></div>
     </div>
+    <p class="gnote">These are the starting limits. You can set your own low and high limits in the app.</p>
   </div>
 </section>
 
@@ -257,7 +261,7 @@
 <!-- WORKS WITH -->
 <section class="sec" id="works-with" aria-labelledby="w-title">
   <div class="wrap">
-    <span class="kicker">Before you buy</span>
+    <span class="kicker">Before you start</span>
     <h2 id="w-title">What you <span>need</span></h2>
     <div class="two">
       <div class="panel">
@@ -337,10 +341,10 @@
       </ol>
       <p>Phone and watch on the same Wi-Fi. Keep Bluetooth on.</p>
       <p>Need help? <a href="mailto:lippyroboticslabs@gmail.com?subject=ClearBG%20Watch">lippyroboticslabs@gmail.com</a></p>
-      <p class="soon-note">ClearBG Installer, version 1.1.0 (about 17 MB). Installer source code: <a href="https://github.com/Patevan9/ClearBG-Watch">github.com/Patevan9/ClearBG-Watch</a> (GPL-3.0).</p>
+      <p class="soon-note">ClearBG Installer, version 1.1.2 (about 17 MB). Installer source code: <a href="https://github.com/Patevan9/ClearBG-Watch">github.com/Patevan9/ClearBG-Watch</a> (GPL-3.0).</p>
       <details class="dl-details">
         <summary>Details</summary>
-        <p class="soon-note">SHA-256 file fingerprint, for checking that your download is exactly the file we published. You do not need this to install ClearBG Watch.<br><span class="hash">a528864eee666d2c5ae39b693800993f6cb5d02429199c2c7314c7a48bb3d329</span></p>
+        <p class="soon-note">SHA-256 file fingerprint, for checking that your download is exactly the file we published. You do not need this to install ClearBG Watch.<br><span class="hash">c40552f404bb4a99d1cbde742fdca7f4932d01f1ef07bff9663f0a8c1116e12a</span></p>
       </details>
     </div>
   </div>
