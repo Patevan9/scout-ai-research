@@ -168,6 +168,33 @@ not by itself justify more autonomy. Autonomy expands only after the policy
 engine, eval suite, and audit log have proven themselves at the current
 capability level.
 
+## Permanent rule: GitHub Actions cost control (approved by Patrick, Nov 29, 2026)
+
+Applies to every Lippy Robotics Labs project and every Claude session.
+Priority order: **Stability first. Cost control second. New features third.**
+
+All projects must stay inside GitHub's free Actions allowance (2,000 minutes a
+month, counted only for **private** repositories; public repos and the public
+website cost nothing). Patrick cannot afford unexpected charges.
+
+1. Do not trigger GitHub Actions unnecessarily.
+2. Group related changes into one push when practical.
+3. Use local validation (tests, builds, previews) whenever it is available.
+4. Ask Patrick before triggering any nonessential cloud build.
+5. Preserve all essential security, testing, release and deployment systems.
+6. Never make a private repository public to save money.
+7. Never authorize paid services or additional spending.
+8. Never sacrifice stability, reliability or security to reduce usage.
+
+Audit baseline (Nov 1-29, 2026, ~1,690 visible minutes of 1,801 used):
+Rollabop DEV builds ~690 (no Godot/Gradle cache), Recipearl test build on
+every push ~600, ClearBG emulator test on every push ~195, ClearBG build ~105,
+Recipearl Play release ~70, Captraze ~35 (already efficient). Approved fixes:
+Recipearl builds on request only; ClearBG emulator test manual/pre-release;
+Rollabop caching; Rollabop duplicate pull_request trigger removed + cancel
+superseded builds; Recipearl artifact retention 7 days. Patrick to keep a $0
+Actions budget with "stop usage" on in GitHub billing settings.
+
 ## Working rules
 
 - Groundwork only until the owner explicitly authorizes moving past it.
