@@ -6,7 +6,7 @@ Website and app roadmaps are independent. Stability first, cost control second, 
 - **Stage 0 (accuracy fixes): PUBLISHED Dec 4, 2026** (site commit cb83792; rollback = revert cb83792, previous main 3a3b4f7).
   Privacy box rewritten (no "anonymous", no "only/never"), "no tracking" removed, "Never lose a recipe" -> "Safety nets",
   import wording, "Helping keep your recipes safe" heading (menu: "Keeping recipes safe"), 0.7 and 0.8 included.
-- **Privacy policy corrections:** full before/after prepared Dec 4 (draft branch privacy-corrections, 9 changes, one file); drafted (8 sentences: "anonymous", "never/only", phone-to-phone transfer,
+- **Privacy policy corrections:** full before/after prepared Dec 4 (draft branch privacy-corrections, 9 changes, one file); revision 2 prepared (support-email wording, own-systems sentence, Billing "not yet verified"); drafted (8 sentences: "anonymous", "never/only", phone-to-phone transfer,
   Google Play Billing diagnostics). Awaiting separate approval. PRIORITY, to keep website, policy and Play Data Safety consistent.
 - **Stage 1 REQUIRED accessibility fix (recorded Dec 4, 2026):** dark-mode red link in the Recipearl privacy box is 4.2:1; must reach at least 4.5:1 (proposed #f07a80 = 5.8:1).
 - **Stage 1 (basic SEO):** approved to prepare only. Title: "Recipearl Recipe Manager for Android | Save Recipes".
@@ -27,6 +27,11 @@ important disclosures or weakening transparency. Technical detail belongs in the
 - Claims rechecked against the version testers actually have before any publish. Present-tense wording only
   (no "never/forever"), because of future Ask AI, membership and possible optional ads.
 - Accessibility (Atkinson Hyperlegible, large text and buttons, WCAG AA), phone performance and SEO are top priorities.
+
+## Future features: separate privacy review required (recorded Dec 4, 2026)
+Ask AI, Discover Recipes, Connected AI, Recipearl Picks, Community and any advertising (including optional rewarded ads)
+each need their own privacy review, privacy policy update and Play Data Safety update BEFORE release.
+Never describe them on the website or in the policy as available until they are released to users.
 
 ## Outstanding
 - Play Console: confirm 0.31.1-beta1 review finished; Data Safety declares ML Kit (device/other IDs, diagnostics) and Billing diagnostics.
