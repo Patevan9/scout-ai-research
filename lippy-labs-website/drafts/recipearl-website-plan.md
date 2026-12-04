@@ -1,0 +1,35 @@
+# Recipearl website plan (record)
+
+Website and app roadmaps are independent. Stability first, cost control second, new features third. $0 additional spending.
+
+## Stage status
+- **Stage 0 (accuracy fixes): PUBLISHED Dec 4, 2026** (site commit cb83792; rollback = revert cb83792, previous main 3a3b4f7).
+  Privacy box rewritten (no "anonymous", no "only/never"), "no tracking" removed, "Never lose a recipe" -> "Safety nets",
+  import wording, "Helping keep your recipes safe" heading (menu: "Keeping recipes safe"), 0.7 and 0.8 included.
+- **Privacy policy corrections:** drafted (8 sentences: "anonymous", "never/only", phone-to-phone transfer,
+  Google Play Billing diagnostics). Awaiting separate approval. PRIORITY, to keep website, policy and Play Data Safety consistent.
+- **Stage 1 (basic SEO):** approved to prepare only. Title: "Recipearl Recipe Manager for Android | Save Recipes".
+  Share image 1200x630 approved. Separate preview, tests and publishing approval.
+- **C3 (future official website):** foundation agreed; not started.
+
+## Design consideration for Stage 1 / C3 (recorded Dec 4, 2026)
+The new Stage 0 privacy box is much longer than the original. Explore a more compact, welcoming presentation
+(for example a short reassuring summary with the details one tap away, or icon rows) WITHOUT removing
+important disclosures or weakening transparency. Technical detail belongs in the full privacy policy.
+
+## C3 decisions
+- Headline "Your recipes. Your kitchen. Your way."; app colors; warm cookbook look; family recipe section.
+- Membership section and its menu links fully hidden until the plan is approved. No Lifetime references.
+- Original AI demo food photos + original recipes (with ChatGPT), loaded into the app; genuine light and dark screenshots.
+  AI photos labelled; never presented as family or customer photos.
+- Language infrastructure built in but hidden until the app supports another language.
+- Claims rechecked against the version testers actually have before any publish. Present-tense wording only
+  (no "never/forever"), because of future Ask AI, membership and possible optional ads.
+- Accessibility (Atkinson Hyperlegible, large text and buttons, WCAG AA), phone performance and SEO are top priorities.
+
+## Outstanding
+- Play Console: confirm 0.31.1-beta1 review finished; Data Safety declares ML Kit (device/other IDs, diagnostics) and Billing diagnostics.
+- Exact Google Play Billing Library diagnostics: unverified.
+- Dark-mode contrast: red privacy link in the Recipearl privacy box is 4.2:1 (fix proposed for Stage 1).
+- Homepage ClearBG section says "No tracking" (not part of Stage 0; ClearBG is a separate app, review separately if wanted).
+- TalkBack check on Patrick's phone.
