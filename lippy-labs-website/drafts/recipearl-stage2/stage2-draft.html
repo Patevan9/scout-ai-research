@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Recipearl Recipe Manager for Android | Save, organize and share your recipes</title>
+<meta name="description" content="Recipearl is a recipe manager for Android. Save recipes from websites, photos and family cards, make shopping lists and keep your collection on your phone.">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Fraunces:opsz,wght@9..144,600;9..144,800&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#FFF8EC;--cream2:#FBF1E2;--card:#FFFFFF;--ink:#2B1B17;--muted:#5E4A42;--line:#EADCC6;--red:#B3121B;--red-d:#8E0E15;--plum:#6A2C6E;--basil:#2E6B31;--wood:#E9B98A;--head:'Fraunces',Georgia,serif}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+img,svg{display:block;max-width:100%}
+body{background:var(--cream);color:var(--ink);font:18px/1.6 'Atkinson Hyperlegible',system-ui,sans-serif;overflow-x:clip}
+a{color:var(--red)}
+.wrap{max-width:1200px;margin:0 auto;padding-inline:max(5vw,20px)}
+.mock{background:#222;color:#ffd75e;font:700 13px/1.4 system-ui;padding:8px 16px;text-align:center}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:8px 12px;z-index:9}
+:focus-visible{outline:3px solid var(--basil);outline-offset:3px;border-radius:6px}
+/* header */
+.top{position:sticky;top:0;z-index:5;background:rgba(255,248,236,.96);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:22px;min-height:72px}
+.brand{display:flex;gap:10px;align-items:center;font:800 1.45rem var(--head);color:var(--ink);text-decoration:none}.brand img{width:44px;height:44px}
+.nav nav{display:flex;gap:2px;margin-left:auto}.nav nav a{color:var(--ink);text-decoration:none;padding:10px 14px;border-radius:10px}.nav nav a:hover{background:var(--cream2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 28px;border-radius:999px;font-weight:700;font-size:1.05rem;text-decoration:none;border:2px solid transparent}
+.btn-red{background:var(--red);color:#fff}.btn-red:hover{background:var(--red-d)}
+.btn-line{border-color:#D9C3A4;color:var(--ink);background:#fff}.btn-sm{min-height:46px;padding:0 20px}
+/* hero */
+.hero{position:relative;padding:56px 0 40px;overflow:hidden;background:linear-gradient(170deg,var(--cream) 50%,#F6E2C2)}
+.hero-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:32px;align-items:center}
+.kicker{font-weight:700;color:var(--plum);font-size:1rem}
+h1{font:800 clamp(2.6rem,5.6vw,4.4rem)/1.04 var(--head);letter-spacing:-.02em;margin:10px 0 18px}
+h1 span{color:var(--red)}
+.lead{font-size:1.25rem;color:var(--muted);max-width:34ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 14px}
+.avail{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:1rem}
+.avail i{width:10px;height:10px;border-radius:50%;background:var(--basil);box-shadow:0 0 0 4px #D6EED3}
+.stage{position:relative;height:600px}
+.stage svg.table{position:absolute;bottom:-40px;left:-40px;width:calc(100% + 140px);height:340px;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 30%);mask-image:linear-gradient(90deg,transparent 0,#000 30%)}
+.hero-in>div:first-child{position:relative;z-index:3}
+.phone .ph{height:100%;min-height:0;border-radius:26px}
+.phone{position:relative;width:250px;aspect-ratio:9/19;border-radius:36px;border:9px solid #1d1714;background:#1d1714;box-shadow:0 30px 60px rgba(60,25,10,.28);overflow:hidden}
+.phone img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:26px}
+.stage .p1{position:absolute;right:18%;top:10px;z-index:2}
+.stage .p2{position:absolute;right:56%;top:70px;transform:rotate(-7deg);z-index:1}
+/* slot = photo/screenshot still to be captured */
+.slot{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:18px;background:repeating-linear-gradient(45deg,#FBEBD3 0 14px,#F7E2C3 14px 28px);color:#6b4b2e;font-weight:700;font-size:.95rem;border:2px dashed #C9A27A}
+.phone .slot{width:100%;height:100%;border-radius:26px;border:none;font-size:.9rem}
+.slot small{font-weight:400;font-size:.85rem}
+/* strip */
+.strip{background:var(--plum);color:#fff;padding:18px 0}
+.trust{list-style:none;display:flex;flex-wrap:wrap;gap:10px 34px;justify-content:center;font-size:1.05rem}
+.trust li{display:flex;align-items:center;gap:9px}.trust svg{width:22px;height:22px;flex:none}
+/* showcase */
+.sec{padding:76px 0}
+h2{font:800 clamp(2rem,3.8vw,2.9rem)/1.1 var(--head);letter-spacing:-.015em;margin-bottom:12px}
+.sub{color:var(--muted);font-size:1.15rem;max-width:58ch}
+.show{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;margin-top:36px}
+.show figure{display:flex;flex-direction:column;gap:14px}
+.show .phone{width:100%;border-width:7px;border-radius:28px}.show .phone img,.show .phone .slot{border-radius:20px}
+.show figcaption b{display:block;font:700 1.15rem/1.25 var(--head);margin-bottom:4px}
+.show figcaption{color:var(--muted);font-size:.98rem}
+/* feature rows */
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center;padding:28px 0}
+.row .art{display:flex;justify-content:center}
+.row h3{font:800 1.9rem/1.15 var(--head);margin-bottom:10px}
+.row p{color:var(--muted);font-size:1.12rem;max-width:46ch}
+.row ul{list-style:none;margin-top:14px}.row li{padding-left:30px;position:relative;margin-bottom:6px}
+.row li::before{content:"";position:absolute;left:4px;top:.45em;width:14px;height:8px;border-left:3px solid var(--basil);border-bottom:3px solid var(--basil);transform:rotate(-45deg)}
+/* family band */
+.family{background:#F3E1C6;position:relative;overflow:hidden}
+.fam-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.fam-art{position:relative;height:440px}
+.card{position:absolute;left:4%;top:40px;width:72%;max-width:400px;background:#FFFDF6;border:1px solid #D9C29C;padding:26px 28px;box-shadow:0 16px 34px rgba(70,35,10,.2);transform:rotate(-4deg);background-image:repeating-linear-gradient(transparent 0 33px,#CFE0EF 33px 34px);background-position:0 70px}
+.card .t{font:italic 700 1.7rem/1.2 Georgia,serif;color:#35407a;margin-bottom:18px}
+.card p{font:italic 1.1rem/34px Georgia,serif;color:#35407a}
+.fam-art .photo{position:absolute;right:2%;bottom:20px;width:52%;aspect-ratio:4/5;transform:rotate(5deg);background:#fff;padding:12px 12px 40px;box-shadow:0 18px 36px rgba(70,35,10,.25)}
+.fam-art .photo .slot{width:100%;height:100%}
+.family blockquote{font:600 1.3rem/1.5 var(--head);color:var(--ink);border-left:4px solid var(--red);padding-left:16px;margin:18px 0}
+.family p{color:var(--muted);max-width:50ch;margin-bottom:12px}
+/* small features */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px;margin-top:30px}
+.tile{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px}
+.tile svg{width:40px;height:40px;flex:none}
+.tile b{display:block;font-size:1.05rem}.tile span{color:var(--muted);font-size:.95rem}
+/* privacy */
+.priv{background:#fff}
+.priv-in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:center}
+.facts{display:grid;gap:12px}
+.fact{display:flex;gap:14px;align-items:center;padding:14px 18px;border:1px solid var(--line);border-radius:16px;background:var(--cream)}
+.fact svg{width:34px;height:34px;flex:none}
+/* plans */
+.plans .row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:28px;max-width:860px}
+.plan{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px}
+.plan.hi{border:2px solid var(--red);box-shadow:0 16px 40px rgba(179,18,27,.1)}
+.plan h3{font:800 1.5rem var(--head)}.plan .price{font:800 2.4rem var(--head);color:var(--red);margin:6px 0}
+.plan .tbd{display:inline-block;background:#FFF0C7;border:1px dashed #C9A23A;color:#6b4b00;font-size:.85rem;font-weight:700;padding:3px 10px;border-radius:8px;margin-bottom:10px}
+.plan p{color:var(--muted)}
+/* faq */
+.faq-list{max-width:860px;margin-top:22px}
+details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin-bottom:10px}
+summary{font-weight:700;font-size:1.1rem;cursor:pointer}details p{color:var(--muted);margin-top:8px}
+/* final cta */
+.final{background:var(--red);color:#fff;text-align:center;padding:64px 0}
+.final h2{color:#fff}.final p{color:#FFE3E0;font-size:1.15rem;margin:0 auto 22px;max-width:50ch}
+.final .btn-red{background:#fff;color:var(--red)}
+/* footer */
+.foot{background:var(--ink);color:#F6EBDD;padding:44px 0 32px}
+.foot-in{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr));gap:28px}
+.foot a{color:#F6EBDD;text-decoration:none}.foot a:hover{text-decoration:underline}
+.foot h4{font-size:1rem;margin-bottom:8px;color:#E9B98A}.foot li{list-style:none;margin-bottom:6px}
+.foot .lang{display:inline-flex;gap:8px;align-items:center;border:1px solid #5b4a42;border-radius:10px;padding:8px 12px;margin-top:10px;font-size:.95rem}
+.foot .legal{border-top:1px solid #4A3B34;margin-top:30px;padding-top:18px;font-size:.9rem;color:#CDBBAC}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media (max-width:1050px){.show{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:860px){
+ .nav nav{display:none}.hero-in,.row,.fam-in,.priv-in,.plans .row2{grid-template-columns:1fr}.foot-in{grid-template-columns:1fr 1fr}
+ .stage{height:470px}.stage .p1{right:6%;width:200px}.stage .p2{right:auto;left:4%;width:190px}
+ .stage svg.table{height:240px;left:-40px;width:calc(100% + 80px);-webkit-mask-image:none;mask-image:none}.row .art{order:-1}.fam-art{height:380px}.sec{padding:52px 0}.hero{padding:34px 0 20px}
+ .show{grid-template-columns:repeat(5,minmax(160px,1fr));overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}.show figure{scroll-snap-align:start}
+}
+@media (max-width:480px){.stage .p1{width:180px}.stage .p2{width:165px}.foot-in{grid-template-columns:1fr}}
+.foot li{overflow-wrap:anywhere}
+
+/* C3 additions */
+.ph{position:relative;display:flex;align-items:flex-end;overflow:hidden;border-radius:18px;color:#fff;font-weight:700;background:radial-gradient(circle at 35% 35%,var(--a,#e9a25d),var(--b,#7a2e14));min-height:180px}
+.ph::after{content:"AI demo photo";position:absolute;top:10px;left:10px;background:rgba(0,0,0,.55);color:#fff;font-size:.72rem;font-weight:700;padding:3px 8px;border-radius:99px}
+.ph span{position:relative;z-index:1;width:100%;padding:28px 14px 12px;background:linear-gradient(transparent,rgba(0,0,0,.55));font-size:1rem}
+.foodbar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:-10px}
+.foodbar .ph{min-height:200px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:32px;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px;position:relative}
+.step .n{display:inline-flex;width:44px;height:44px;border-radius:50%;background:var(--red);color:#fff;font:800 1.3rem var(--head);align-items:center;justify-content:center;margin-bottom:12px}
+.step h3{font:800 1.5rem var(--head);margin-bottom:6px}.step p{color:var(--muted)}
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:30px}
+.why div{padding:22px;border-radius:20px;background:#fff;border:1px solid var(--line)}
+.why b{display:block;font:700 1.25rem/1.25 var(--head);margin-bottom:6px}.why span{color:var(--muted)}
+.why svg{width:46px;height:46px;margin-bottom:10px}
+.gal-wrap{position:relative;margin-top:30px}
+.gal{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;list-style:none}
+.gal li{display:flex;flex-direction:column;gap:12px}
+.gal .phone{width:100%;border-width:7px;border-radius:28px}.gal .phone img,.gal .phone .ph{border-radius:20px;height:100%;min-height:0}
+.gal b{display:block;font:700 1.15rem/1.25 var(--head);margin-bottom:4px}.gal p{color:var(--muted);font-size:.98rem}
+.gal-ctl{display:none;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 12px;margin-top:16px}
+.gal-ctl button{min-width:52px;min-height:52px;border-radius:50%;border:2px solid #D9C3A4;background:#fff;font-size:1.4rem;cursor:pointer;color:var(--ink)}
+.gal-ctl button:disabled{opacity:.35}
+.dots{display:flex;gap:6px}.dots button{min-width:28px;min-height:28px;border:none;background:none;padding:0;display:flex;align-items:center;justify-content:center}
+.dots button i{width:12px;height:12px;border-radius:50%;background:#D9C3A4;display:block}.dots button[aria-current=true] i{background:var(--red);width:26px;border-radius:6px}
+.gal-status{font-size:1rem;color:var(--muted);text-align:center;white-space:nowrap}.dots{order:5;flex-basis:100%;justify-content:center}
+.road{margin-top:24px}
+@media (max-width:1050px){.gal{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:860px){.steps,.why{grid-template-columns:1fr}.foodbar{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;padding:4px 2px 10px;scrollbar-width:none}.gal::-webkit-scrollbar{display:none}
+ .gal li{flex:0 0 72%;scroll-snap-align:center}.gal-ctl{display:flex}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="mock">STAGE 2 DRAFT LAYOUT. Not published. Real Recipearl screenshots (preliminary). Soup photo rights unconfirmed. Warm "AI demo photo" boxes still waiting for demo photos.</div>
+<header class="top"><div class="wrap nav">
+<a class="brand" href="#"><img src="img/icon.webp" alt="">Recipearl</a>
+<nav aria-label="Main"><a href="#how">How it works</a><a href="#see">See it</a><a href="#family">Family recipes</a><a href="#faq">FAQ</a></nav>
+<a class="btn btn-red btn-sm" href="#get">Join the beta</a>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap hero-in">
+<div>
+<p class="kicker">Recipearl Recipe Manager for Android</p>
+<h1>Your recipes.<br>Your kitchen.<br><span>Your way.</span></h1>
+<p class="lead">Save recipes from websites, photos and family cards. Organize them, shop from them, share them, and cook from a clear, easy-to-read page.</p>
+<div class="cta" id="get"><a class="btn btn-red" href="#">Join the free beta on Google Play</a><a class="btn btn-line" href="#how">How it works</a></div>
+<p class="avail"><i aria-hidden="true"></i>In closed testing now.</p>
+</div>
+<div class="stage" aria-hidden="true">
+
+
+<svg class="table" viewBox="0 0 700 330" preserveAspectRatio="xMidYMax slice">
+ <defs>
+  <pattern id="ging" width="44" height="44" patternUnits="userSpaceOnUse" patternTransform="rotate(-8)"><rect width="44" height="44" fill="#F4ECF6"/><rect width="22" height="44" fill="#B57CBB" opacity=".55"/><rect width="44" height="22" fill="#B57CBB" opacity=".55"/></pattern>
+  <linearGradient id="wood" x1="0" x2="1"><stop offset="0" stop-color="#E9B98A"/><stop offset="1" stop-color="#C98A50"/></linearGradient>
+ </defs>
+ <path d="M0 120 Q350 70 700 110 L700 330 L0 330Z" fill="url(#ging)"/>
+ <ellipse cx="560" cy="250" rx="120" ry="38" fill="#7b3d22" opacity=".16"/>
+ <g transform="translate(470 150) rotate(-18)"><ellipse cx="0" cy="0" rx="52" ry="34" fill="url(#wood)"/><ellipse cx="-4" cy="-4" rx="36" ry="21" fill="#D79C63"/><rect x="40" y="-9" width="210" height="18" rx="9" fill="url(#wood)"/></g>
+ <g fill="#2E6B31"><path d="M70 150 q40 -50 90 -20 q-40 45 -90 20z"/><path d="M110 190 q55 -30 95 10 q-55 30 -95 -10z" fill="#3F8A3B"/><path d="M40 205 q20 -55 75 -55 q-15 55 -75 55z" fill="#4E9A45"/></g>
+ <g stroke="#1f4d21" stroke-width="2" fill="none" opacity=".6"><path d="M75 150 q40 -12 80 -18"/><path d="M115 190 q40 -6 85 8"/><path d="M45 202 q30 -25 65 -48"/></g>
+</svg>
+<figure class="phone p2"><picture><source srcset="img/rp-shot-add-dark.webp" media="(prefers-color-scheme: dark)"><img src="img/rp-shot-add-light.webp" alt="" width="600" height="1267"></picture></figure>
+<figure class="phone p1"><picture><source srcset="img/rp-shot-recipe-dark.webp" media="(prefers-color-scheme: dark)"><img src="img/rp-shot-recipe-light.webp" alt="" width="600" height="1267"></picture></figure>
+</div></div></section>
+<section class="strip"><div class="wrap"><ul class="trust"><li><svg viewBox="0 0 24 24" fill="none" stroke="#FFE3B8" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>No account needed</li><li><svg viewBox="0 0 24 24" fill="none" stroke="#FFE3B8" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>No ads</li><li><svg viewBox="0 0 24 24" fill="none" stroke="#FFE3B8" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Your recipes stay on your phone</li><li><svg viewBox="0 0 24 24" fill="none" stroke="#FFE3B8" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Easy to read, built for accessibility</li></ul></div></section>
+
+<section class="sec" style="padding-bottom:30px"><div class="wrap"><div class="foodbar" aria-hidden="true"><div class="ph " style="--a:#ef8a5a;--b:#8e2a14"><span>Creamy tomato soup</span></div><div class="ph " style="--a:#f3cf7a;--b:#8a5a16"><span>Lemon herb chicken</span></div><div class="ph " style="--a:#f0b46a;--b:#8b4a1a"><span>Grandma's apple pie</span></div><div class="ph " style="--a:#e9d27a;--b:#4f6b22"><span>Garden pasta</span></div></div></div></section>
+
+<section class="sec" id="how" style="padding-top:30px"><div class="wrap">
+<h2>Find it. Save it. Enjoy it.</h2>
+<p class="sub">Three steps from a recipe you love to dinner on the table.</p>
+<div class="steps">
+<div class="step"><span class="n">1</span><h3>Find it</h3><p>On a recipe website, in a message, a cookbook or Grandma's recipe box.</p></div>
+<div class="step"><span class="n">2</span><h3>Save it</h3><p>Tap Share and choose Recipearl, paste the text, or take a photo. Check it and tap Save.</p></div>
+<div class="step"><span class="n">3</span><h3>Enjoy it</h3><p>Cook from a clear page with tick-off steps, timers and a shopping list.</p></div>
+</div></div></section>
+
+<section class="sec" id="see" style="background:#fff"><div class="wrap">
+<h2>See Recipearl in action</h2>
+<p class="sub">Five screens from the real app.</p>
+<div class="gal-wrap" role="region" aria-roledescription="carousel" aria-label="Recipearl app screenshots">
+<ul class="gal" id="gal">
+<li id="g1" aria-label="1 of 5"><div class="phone"><div class="ph " style="--a:#f2c27b;--b:#a5401c"><span>Your collection, light mode</span></div></div><div><b>Your collection</b><p>Every favorite in one place, easy to search and sort.</p></div></li>
+<li id="g2" aria-label="2 of 5"><div class="phone"><picture><source srcset="img/rp-shot-recipe-dark.webp" media="(prefers-color-scheme: dark)"><img src="img/rp-shot-recipe-light.webp" alt="Creamy Tomato Soup recipe page with photo, rating stars, servings and Edit Recipe" width="600" height="1267" loading="lazy"></picture></div><div><b>A clear recipe page</b><p>Big text, tick-off steps, and timers that open your Clock app.</p></div></li>
+<li id="g3" aria-label="3 of 5"><div class="phone"><picture><source srcset="img/rp-shot-add-dark.webp" media="(prefers-color-scheme: dark)"><img src="img/rp-shot-add-light.webp" alt="Add a Recipe screen: From a Website, Paste Recipe Text, Take a Photo, Choose a Photo, Enter Manually" width="600" height="1267" loading="lazy"></picture></div><div><b>Save from anywhere</b><p>Websites, photos, screenshots, messages or by hand.</p></div></li>
+<li id="g4" aria-label="4 of 5"><div class="phone"><picture><source srcset="img/rp-shot-shopping-dark.webp" media="(prefers-color-scheme: dark)"><img src="img/rp-shot-shopping-light.webp" alt="Shopping List for Creamy Tomato Soup with two items checked off" width="600" height="1267" loading="lazy"></picture></div><div><b>Shopping made easy</b><p>Add ingredients in one tap, check them off at the store.</p></div></li>
+<li id="g5" aria-label="5 of 5"><div class="phone"><picture><source srcset="img/rp-shot-share-dark.webp" media="(prefers-color-scheme: dark)"><img src="img/rp-shot-share-light.webp" alt="Share Recipe window with Include Photo and Include Notes" width="600" height="1267" loading="lazy"></picture></div><div><b>Share the good ones</b><p>Send a recipe with its photo, or print it as a PDF.</p></div></li>
+</ul>
+<div class="gal-ctl"><button type="button" id="prev" aria-label="Previous screenshot">&#8249;</button><span class="gal-status" id="gstat" aria-live="polite">1 of 5</span><div class="dots" id="dots"></div><button type="button" id="next" aria-label="Next screenshot">&#8250;</button></div>
+</div></div></section>
+
+<section class="sec"><div class="wrap">
+<h2>Why people choose Recipearl</h2>
+<div class="why">
+<div><svg viewBox="0 0 46 46"><rect width="46" height="46" rx="14" fill="#FFDAD5"/><text x="23" y="31" text-anchor="middle" font-family="Georgia" font-weight="700" font-size="22" fill="#B3121B">Aa</text></svg><b>Easy to read</b><span>Large, clear text in light or dark mode, made with accessibility in mind from day one.</span></div>
+<div><svg viewBox="0 0 46 46"><rect width="46" height="46" rx="14" fill="#D6EED3"/><path d="M16 22v-4a7 7 0 0 1 14 0v4M14 22h18v12H14z" stroke="#2E6B31" stroke-width="2.6" fill="none"/></svg><b>Your collection stays with you</b><span>No account and no ads. Recipes are kept on your phone, and you choose where backups go.</span></div>
+<div><svg viewBox="0 0 46 46"><rect width="46" height="46" rx="14" fill="#F6D9F5"/><path d="M14 30l4-12 6 8 4-5 5 9z" stroke="#6A2C6E" stroke-width="2.4" fill="none"/><circle cx="30" cy="16" r="3" fill="#6A2C6E"/></svg><b>Reads handwritten cards</b><span>Take a photo of a recipe card or cookbook page. It's read on your phone, and you check every line.</span></div>
+<div><svg viewBox="0 0 46 46"><rect width="46" height="46" rx="14" fill="#FFF0C7"/><path d="M23 13l9 4v7c0 6-4 9-9 11-5-2-9-5-9-11v-7z" stroke="#B88A18" stroke-width="2.4" fill="none"/></svg><b>Gentle safety nets</b><span>Duplicate warnings, Recently Deleted and Undo Last Edit make mistakes easy to fix.</span></div>
+<div><svg viewBox="0 0 46 46"><rect width="46" height="46" rx="14" fill="#FFDAD5"/><path d="M14 18h18l-2 14H16zM18 18a5 5 0 0 1 10 0" stroke="#B3121B" stroke-width="2.4" fill="none"/></svg><b>From recipe to grocery list</b><span>Add ingredients in one tap, untick what you have, and check items off in the store.</span></div>
+<div><svg viewBox="0 0 46 46"><rect width="46" height="46" rx="14" fill="#D6EED3"/><path d="M23 33s-9-5-9-11a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 6-9 11-9 11z" stroke="#2E6B31" stroke-width="2.4" fill="none"/></svg><b>Made with care</b><span>Built by a small independent developer who listens to every tester.</span></div>
+</div></div></section>
+
+<section class="sec" style="padding-top:20px"><div class="wrap">
+<div class="row"><div><h3>Save a recipe in seconds</h3><p>Found something delicious? Tap Share in your browser and choose Recipearl. It reads the page and fills in the ingredients, steps and photo. You check it, then tap Save.</p>
+<ul><li>Works with many recipe websites</li><li>Reads recipe cards and cookbook pages from a photo, on your phone</li><li>Warns you before saving a recipe you already have</li></ul></div>
+<div class="art"><figure class="phone"><picture><source srcset="img/rp-shot-add-dark.webp" media="(prefers-color-scheme: dark)"><img src="img/rp-shot-add-light.webp" alt="Add a Recipe screen" width="600" height="1267" loading="lazy"></picture></figure></div></div>
+<div class="row"><div class="art"><figure class="phone"><picture><source srcset="img/rp-shot-addtolist-dark.webp" media="(prefers-color-scheme: dark)"><img src="img/rp-shot-addtolist-light.webp" alt="Add to Shopping List window with ingredients ticked" width="600" height="1267" loading="lazy"></picture></figure></div>
+<div><h3>From recipe to shopping list</h3><p>Untick what you already have, add the rest in one tap, and check items off as you shop. Changing the list never changes your recipes.</p></div></div>
+<div class="row"><div><h3>Cook with confidence</h3><p>Big, clear steps you can tick off as you go. Tap a cooking time and your phone's Clock app starts the timer.</p><ul><li>Tick off ingredients and steps</li><li>Change servings and the amounts update</li><li>Keep the screen on while you cook</li></ul></div>
+<div class="art"><figure class="phone"><picture><source srcset="img/rp-shot-cooking-dark.webp" media="(prefers-color-scheme: dark)"><img src="img/rp-shot-cooking-light.webp" alt="Creamy Tomato Soup steps with one step ticked and timer buttons" width="600" height="1267" loading="lazy"></picture></figure></div></div>
+</div></section>
+<section class="sec family" id="family"><div class="wrap fam-in">
+<div class="fam-art" aria-hidden="true">
+<div class="card"><p class="t">Grandma's Apple Pie</p><p>2 cups flour<br>1 tsp cinnamon<br>6 apples, sliced thin<br>bake until golden, with love</p></div>
+<div class="photo"><div class="ph " style="--a:#f0b46a;--b:#8b4a1a"><span>Your own family photo could go here</span></div></div>
+</div>
+<div>
+<h2>Some recipes are more than just food.</h2>
+<blockquote>The cake for every birthday. The soup that means home. The card in Grandma's handwriting.</blockquote>
+<p>Recipearl helps you keep your family favorites, traditions and memories together in your own digital cookbook. Snap a photo of a handwritten card, add your notes and the stories behind it, and share it with the people who should have it next.</p>
+<p><b>Keep them safe:</b> make a backup now and then, and keep the file somewhere you trust, like Google Drive.</p>
+</div></div></section><section class="sec"><div class="wrap">
+<h2>And the little things that make cooking easier</h2>
+<div class="grid">
+<div class="tile"><svg viewBox="0 0 40 40"><rect width="40" height="40" rx="12" fill="#FFDAD5"/><path d="M12 25l6-6 4 4 7-8" stroke="#B3121B" stroke-width="2.6" fill="none" stroke-linecap="round"/></svg><div><b>Change servings</b><span>Amounts update for you.</span></div></div>
+<div class="tile"><svg viewBox="0 0 40 40"><rect width="40" height="40" rx="12" fill="#D6EED3"/><circle cx="20" cy="21" r="8" stroke="#2E6B31" stroke-width="2.6" fill="none"/><path d="M20 21v-4M17 11h6" stroke="#2E6B31" stroke-width="2.6" stroke-linecap="round"/></svg><div><b>Step timers</b><span>Tap a time to start your Clock app's timer.</span></div></div>
+<div class="tile"><svg viewBox="0 0 40 40"><rect width="40" height="40" rx="12" fill="#F6D9F5"/><circle cx="18" cy="18" r="6" stroke="#6A2C6E" stroke-width="2.6" fill="none"/><path d="M23 23l6 6" stroke="#6A2C6E" stroke-width="2.6" stroke-linecap="round"/></svg><div><b>Search</b><span>By name or ingredient.</span></div></div>
+<div class="tile"><svg viewBox="0 0 40 40"><rect width="40" height="40" rx="12" fill="#FFF0C7"/><path d="M20 11l2.6 5.6 6 .6-4.5 4 1.3 6-5.4-3.2-5.4 3.2 1.3-6-4.5-4 6-.6z" fill="#B88A18"/></svg><div><b>Your own ratings</b><span>Stars only you see.</span></div></div>
+<div class="tile"><svg viewBox="0 0 40 40"><rect width="40" height="40" rx="12" fill="#FFDAD5"/><path d="M13 16h14v10H13zM16 16v-4h8v4M16 26v3h8v-3" stroke="#B3121B" stroke-width="2.4" fill="none"/></svg><div><b>Print or PDF</b><span>A clean page for the kitchen.</span></div></div>
+<div class="tile"><svg viewBox="0 0 40 40"><rect width="40" height="40" rx="12" fill="#D6EED3"/><path d="M14 20a6 6 0 1 1 2 4.5M14 26v-6h6" stroke="#2E6B31" stroke-width="2.6" fill="none" stroke-linecap="round"/></svg><div><b>Recently Deleted and Undo</b><span>Mistakes are easy to fix.</span></div></div>
+<div class="tile"><svg viewBox="0 0 40 40"><rect width="40" height="40" rx="12" fill="#F6D9F5"/><path d="M20 11v13M14 19l6 6 6-6M12 29h16" stroke="#6A2C6E" stroke-width="2.6" fill="none" stroke-linecap="round"/></svg><div><b>Import from another app</b><span>From supported export files.</span></div></div>
+<div class="tile"><svg viewBox="0 0 40 40"><rect width="40" height="40" rx="12" fill="#FFF0C7"/><path d="M16 14l10 6-10 6z" fill="#B88A18"/></svg><div><b>Help videos</b><span>Short how-tos inside the app.</span></div></div>
+</div></div></section><section class="sec priv"><div class="wrap priv-in">
+<div><h2>Your recipe collection stays with you</h2>
+<p class="sub">Recipearl keeps your collection on your phone, not on our servers. It goes online only to read the recipe websites you choose, to check purchases with Google Play, and for Google's photo text reader's anonymous usage information.</p>
+<p style="margin-top:14px"><a href="#">Read the privacy policy</a></p></div>
+<div class="facts">
+<div class="fact"><svg viewBox="0 0 34 34"><rect width="34" height="34" rx="10" fill="#D6EED3"/><path d="M11 17l4 4 8-9" stroke="#2E6B31" stroke-width="2.6" fill="none" stroke-linecap="round"/></svg>No account, no ads; your recipes are never uploaded</div>
+<div class="fact"><svg viewBox="0 0 34 34"><rect width="34" height="34" rx="10" fill="#F6D9F5"/><path d="M10 20a5 5 0 0 1 4-8 7 7 0 0 1 12 3 4 4 0 0 1-1 8H11" stroke="#6A2C6E" stroke-width="2.4" fill="none"/></svg>Backup to one file you keep</div>
+<div class="fact"><svg viewBox="0 0 34 34"><rect width="34" height="34" rx="10" fill="#FFDAD5"/><path d="M9 12h16v12H9zM9 12l8 6 8-6" stroke="#B3121B" stroke-width="2.4" fill="none"/></svg>Saved recipes and photo reading work offline</div>
+</div></div></section>
+<!-- Membership hidden until the plan is approved --><section class="sec" id="faq" style="padding-top:20px"><div class="wrap">
+<h2>Questions</h2>
+<div class="faq-list">
+<details open><summary>How do I join the beta?</summary><p>[Tester instructions to be confirmed.]</p></details>
+<details><summary>Can I use it offline?</summary><p>Yes. Your saved recipes, shopping list and reading recipes from photos all work without internet. Saving a recipe from a website needs a connection.</p></details>
+<details><summary>Can I bring recipes from another app?</summary><p>Yes, if that app's export file is one Recipearl supports. Recipearl shows what it found before anything is saved.</p></details>
+<details><summary>What happens when I get a new phone?</summary><p>Make a backup, then choose Restore from Backup on the new phone. Restoring only adds recipes you don't already have.</p></details>
+<details><summary>How do I get help?</summary><p>Watch the Help videos in the app, visit the Support page, or email lippyroboticslabs@gmail.com.</p></details>
+</div></div></section>
+<section class="final"><div class="wrap"><h2>Bring your recipes home</h2><p>Join the free beta and help shape Recipearl before it launches.</p><a class="btn btn-red" href="#">Join the free beta on Google Play</a></div></section>
+</main><footer class="foot"><div class="wrap">
+<div class="foot-in">
+<div><a class="brand" href="#" style="color:#F6EBDD"><img src="img/icon.webp" alt="">Recipearl</a><p style="margin-top:10px;color:#CDBBAC">A recipe manager for Android by Lippy Robotics Labs.</p></div>
+<div><h4>Recipearl</h4><ul><li><a href="#see">Features</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+<div><h4>Help</h4><ul><li><a href="#">Support</a></li><li><a href="#">Recipearl Community on Facebook</a></li><li>lippyroboticslabs@gmail.com</li></ul></div>
+<div><h4>Legal</h4><ul><li><a href="#">Privacy policy</a></li><li><a href="#">Terms of service</a></li><li><a href="#">Lippy Robotics Labs</a></li></ul></div>
+</div>
+<p class="legal">Recipearl is not affiliated with any recipe website or app. Recipes you save belong to their original authors. Copyright © 2026 Patrick Evan Lippy. All rights reserved.</p>
+</div></footer>
+<script>
+{const g=document.getElementById('gal'),items=[...g.children],dots=document.getElementById('dots'),st=document.getElementById('gstat'),pv=document.getElementById('prev'),nx=document.getElementById('next');let cur=0;
+items.forEach((li,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Show screenshot '+(i+1)+' of '+items.length);b.innerHTML='<i></i>';b.onclick=()=>go(i);dots.appendChild(b)});
+function mark(i){cur=i;st.textContent=(i+1)+' of '+items.length;[...dots.children].forEach((b,j)=>b.setAttribute('aria-current',j===i));pv.disabled=i===0;nx.disabled=i===items.length-1}
+function go(i){i=Math.max(0,Math.min(items.length-1,i));const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;g.scrollTo({left:items[i].offsetLeft-g.offsetLeft-(g.clientWidth-items[i].clientWidth)/2,behavior:reduce?'auto':'smooth'});mark(i)}
+pv.onclick=()=>go(cur-1);nx.onclick=()=>go(cur+1);
+g.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){go(cur+1);e.preventDefault()}if(e.key==='ArrowLeft'){go(cur-1);e.preventDefault()}});g.tabIndex=0;
+let t;g.addEventListener('scroll',()=>{clearTimeout(t);t=setTimeout(()=>{const c=g.scrollLeft+g.clientWidth/2;let best=0,d=1e9;items.forEach((li,i)=>{const m=li.offsetLeft-g.offsetLeft+li.clientWidth/2;if(Math.abs(m-c)<d){d=Math.abs(m-c);best=i}});mark(best)},80)});mark(0)}
+</script></body>
+</html>
