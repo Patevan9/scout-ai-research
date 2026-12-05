@@ -28,7 +28,7 @@ behavior, and meaningful facial expression (see "Model-replaceable" below).
 ## Relationship to the Patevan app
 
 - Patevan AI is separate from the current Patevan application.
-- The [`Patevan9/Scout`](https://github.com/Patevan9/Scout) repository is
+- The [`Patevan9/Tolliver`](https://github.com/Patevan9/Tolliver) repository is
   **reference-only** for Patevan AI work — read to understand real architecture
   and real problems, never modified, branched, or committed to from this
   project.

@@ -3,7 +3,7 @@
 **This is an infrastructure/ops tool, not a Patevan AI research finding or
 architecture decision.** It does not touch `docs/decisions/`,
 `RESEARCH_LOG.md`, `SCOUT_AI_STATUS.md`, `SCOUT_AI_RESEARCH_IDEAS.md`,
-benchmarks, fixtures, or scoring, and it never touches `Patevan9/Scout`.
+benchmarks, fixtures, or scoring, and it never touches `Patevan9/Tolliver`.
 
 ## Problem it solves
 
