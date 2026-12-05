@@ -11,7 +11,13 @@ Website and app roadmaps are independent. Stability first, cost control second, 
 - **Stage 1: PUBLISHED Dec 4, 2026** (site commit d68737d; rollback = revert d68737d, previous cb83792): new headline, plum strip, icons, 3 feature cards, compact privacy box, SEO + og-recipearl.jpg, dark-mode link contrast fixed.
 - **Privacy policy corrections rev 2: PUBLISHED Dec 5, 2026** after App Claude's no-conflict confirmation (covers 0.35.2-beta1). Site commit 5161532; rollback = revert 5161532 (previous d68737d).
 - **Next policy update needed when 0.35.x reaches testers/public:** add Share Recipe / Copy Recipe Text (notes off by default, ratings never included) and receiving photos from the Share menu; separate review.
-- **Stage 2 (C3): next and final major improvement before public launch;** waiting for Patrick's images (checklist sent Dec 4).
+- **Stage 2 (C3): design APPROVED Dec 5 2026, built and saved, ON HOLD.** Branch `stage2-c3` in patevan9.github.io (commit f7cf8bd), not merged to main. **Publish only when the advertised 0.35 features (Share Recipe, ratings, Paste Recipe Text) reach testers**, then: fast-forward main, push, verify deploy + app-ads.txt hash. Rollback = revert that commit.
+  - Beta links: Step 1 https://groups.google.com/g/recipearl , Step 2 https://play.google.com/apps/testing/com.lippyrobotics.recipearl
+  - 398-recipe count approved for display; page says screens show a sample collection and Recipearl starts empty (don't imply recipes are included).
+  - Food photos are AI demo images, labelled on the page and on Facebook images. Not tested recipes, not customer photos.
+  - Dark mode added (live page had it). Wording kept present tense.
+  - Verified Dec 5: 17/17 images load at 320-1440 px, light and dark; AI note not clipped; no sideways scroll; links OK.
+  - Promo graphics saved in `recipearl-promo/` (8 Play screenshots, dark settings last; feature graphic 1024x500; Facebook 1080x1080, 1080x1350, cover 1640x624). Source screenshots are 727 px wide (not full-res originals).
 - ~~Stage 1 REQUIRED accessibility fix (recorded Dec 4, 2026):** dark-mode red link in the Recipearl privacy box is 4.2:1; must reach at least 4.5:1 (proposed #f07a80 = 5.8:1).
 - **Stage 1 (basic SEO):** approved to prepare only. Title: "Recipearl Recipe Manager for Android | Save Recipes".
   Share image 1200x630 approved. Separate preview, tests and publishing approval.

@@ -1,0 +1,16 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Fraunces:opsz,wght@9..144,800&display=swap" rel="stylesheet">
+<style>*{margin:0;box-sizing:border-box}html,body{width:1080px;height:1920px;overflow:hidden}
+body{background:var(--bg,#FFF8EC);font-family:'Atkinson Hyperlegible',sans-serif;color:#2B1B17;display:flex;flex-direction:column;align-items:center;position:relative}
+.cap{padding:120px 80px 0;text-align:center}
+h1{font:800 92px/1.05 'Fraunces',Georgia,serif;letter-spacing:-.02em}h1 em{font-style:normal;color:#B3121B}
+p{font-size:44px;line-height:1.3;color:#5E4A42;margin-top:26px}
+.phone{margin-top:70px;width:720px;height:1460px;border-radius:84px;background:#1d1714;padding:20px;box-shadow:0 40px 90px rgba(60,25,10,.28)}
+.phone img,.phone .ph{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:64px;display:block}
+.ph{display:flex;align-items:center;justify-content:center;text-align:center;padding:60px;background:repeating-linear-gradient(45deg,#FBEBD3 0 24px,#F7E2C3 24px 48px);font:700 46px/1.3 'Atkinson Hyperlegible';color:#6b4b2e}
+.strip{position:absolute;left:0;right:0;bottom:0;height:30px;background:#6A2C6E}
+.draft{position:absolute;top:24px;right:28px;font:700 26px sans-serif;color:#fff;background:#B3121B;padding:6px 16px;border-radius:12px}
+</style></head><body><div class="cap"><h1 id="h"></h1><p id="s"></p></div><div class="phone" id="ph"></div><div class="strip"></div>
+<script>const q=new URLSearchParams(location.search);document.getElementById('h').innerHTML=q.get('h');document.getElementById('s').textContent=q.get('s');
+const img=q.get('img');document.getElementById('ph').innerHTML=img?'<img src="'+img+'">':'<div class="ph">'+q.get('ph')+'</div>';
+if(q.get('bg'))document.body.style.setProperty('--bg',q.get('bg'));</script></body></html>

@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Fraunces:opsz,wght@9..144,800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html,body{width:100%;height:100%}
+body{background:linear-gradient(170deg,#FFF8EC 55%,#F6E2C2);font-family:'Atkinson Hyperlegible',sans-serif;color:#2B1B17;position:relative;overflow:hidden;display:grid}
+.ging{position:absolute;left:0;right:0;bottom:0;height:24%;background-color:#efe0f0;background-image:linear-gradient(90deg,rgba(106,44,110,.35) 50%,transparent 50%),linear-gradient(rgba(106,44,110,.35) 50%,transparent 50%);background-size:60px 60px}
+.brand{display:flex;align-items:center;gap:14px;font:700 34px 'Atkinson Hyperlegible';color:#B3121B}.brand img{width:64px;height:64px;border-radius:16px}
+h1{font-family:Fraunces,serif;font-weight:800;line-height:1.02;letter-spacing:-.02em}h1 em{font-style:normal;color:#B3121B}
+.sub{color:#5E4A42}.pill{display:inline-block;background:#B3121B;color:#fff;font-weight:700;border-radius:99px}
+.phone{background:#1d1714;border-radius:44px;padding:12px;box-shadow:0 30px 60px rgba(70,35,10,.35);position:relative;z-index:2}.phone img{width:100%;display:block;border-radius:34px}
+.ai{font-size:20px;color:#5E4A42;margin-top:14px}.cov .ai{font-size:17px;margin-top:10px}
+/* square / portrait */
+.sq{padding:70px 70px 0;grid-template-rows:auto 1fr}.sq h1{font-size:84px;margin:24px 0 14px}.sq .sub{font-size:32px}.sq .pill{font-size:28px;padding:12px 26px;margin-top:22px}
+.sq .phones{position:relative}.sq .phone{position:absolute;width:330px}.sq .p1{right:230px;top:40px;transform:rotate(-4deg)}.sq .p2{right:-10px;top:110px;transform:rotate(5deg)}
+.por .phone{width:380px}.por .p1{right:300px;top:50px}.por .p2{right:0;top:140px}.por h1{font-size:96px}
+/* cover */
+.cov{padding:0 0 0 110px;align-content:start;padding-top:34px;grid-template-columns:1fr 760px;align-items:center}.cov h1{font-size:56px;margin:12px 0 10px}.cov .sub{font-size:24px}.cov .pill{font-size:24px;padding:10px 22px;margin-top:18px}
+.cov .phones{position:relative;height:100%}.cov .phone{position:absolute;width:250px}.cov .p1{left:120px;top:60px;transform:rotate(-5deg)}.cov .p2{left:400px;top:120px;transform:rotate(4deg)}
+.cov .ging{height:17%}
+</style></head><body><div class="ging"></div>
+<div class="txt"><div class="brand"><img src="recipearl-icon.webp" alt="">Recipearl</div>
+<h1>Your recipes.<br>Your kitchen.<br><em>Your way.</em></h1>
+<p class="sub">A recipe manager for Android.<br>No account. No ads.</p><span class="pill">Free beta on Google Play</span><p class="ai">Demo recipes. Food photos created with AI.</p></div>
+<div class="phones"><div class="phone p1"><img src="rp-shot-collection-light.jpg" alt=""></div><div class="phone p2"><img src="rp-shot-recipe-light.jpg" alt=""></div></div>
+<script>const k=new URLSearchParams(location.search).get('k');document.body.className=k;if(k==='por')document.body.classList.add('sq')</script>
+</body></html>
