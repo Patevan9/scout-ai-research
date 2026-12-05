@@ -3,7 +3,7 @@
 A standalone, PC-based test harness for running Scout Intelligence Test
 v1's RAW cases against local models — completely separate from the Patevan
 Android app. It does not require Patevan to run, and it never modifies
-`Patevan9/Scout`.
+`Patevan9/Tolliver`.
 
 **Status: Canonical Context Renderer / Option B pipeline proven with mocks
 and synthetic/pilot data only. No real model has been loaded or run.**

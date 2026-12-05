@@ -11,7 +11,7 @@ competes with ChatGPT or Claude.
 
 ## Relationship to Patevan
 
-The real Patevan app lives at [Patevan9/Scout](https://github.com/Patevan9/Scout) —
+The real Patevan app lives at [Patevan9/Tolliver](https://github.com/Patevan9/Tolliver) —
 a private, local-first AI companion for Android, currently in its stability-first,
 pre-launch phase.
 

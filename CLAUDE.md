@@ -22,7 +22,9 @@ proves worthwhile.
 
 ## Relationship to Patevan — hard boundary
 
-The real app is [Patevan9/Scout](https://github.com/Patevan9/Scout). Current Patevan
+The real app is [Patevan9/Tolliver](https://github.com/Patevan9/Tolliver)
+(renamed from `Patevan9/Scout`; older dated records in this repo still say
+`Patevan9/Scout` and mean the same repository). Current Patevan
 development is stability-first (launch, real-device testing, approved PRs) and
 **must never be interrupted or refactored for this track.** Rules currently in
 force, unless the owner explicitly changes them:
@@ -173,7 +175,7 @@ capability level.
 - Groundwork only until the owner explicitly authorizes moving past it.
 - No repo other than this one is ever modified from this track.
 - Every claim about "what Patevan currently does" gets re-verified against the
-  real `Patevan9/Scout` repo before being trusted — this file is a snapshot,
+  real `Patevan9/Tolliver` repo before being trusted — this file is a snapshot,
   not a live source.
 - Full paste-ready files, clear screenshot-level explanations — same
   communication style Patrick's Patevan sessions use (not a professional

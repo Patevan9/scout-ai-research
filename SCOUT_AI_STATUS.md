@@ -18,7 +18,7 @@ status" and `benchmarks/2026-08-31-qwen3-8b-teacher-reference-experiment.md`)
 
 - **`Patevan9/scout-ai-research`** (this repo) — where all Patevan AI research,
   design, and documentation lives.
-- **`Patevan9/Scout`** (the real app) — **reference-only.** Read to verify
+- **`Patevan9/Tolliver`** (the real app, formerly `Patevan9/Scout`) — **reference-only.** Read to verify
   claims about real architecture and real problems. Never modify, branch,
   commit, or open a PR against it from Patevan AI work. Current Patevan app
   development always takes precedence and is never interrupted for this.
