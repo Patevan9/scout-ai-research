@@ -1,0 +1,16 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Fraunces:opsz,wght@9..144,800&display=swap" rel="stylesheet">
+<style>*{box-sizing:border-box;margin:0}
+body{width:1920px;height:1080px;overflow:hidden;background:linear-gradient(170deg,#FFF8EC 55%,#F6E2C2);font-family:'Atkinson Hyperlegible',sans-serif;color:#2B1B17;display:grid;grid-template-columns:1fr 960px;align-items:center;position:relative}
+.ging{position:absolute;left:0;right:0;bottom:0;height:90px;background-color:#efe0f0;background-image:linear-gradient(90deg,rgba(106,44,110,.35) 50%,transparent 50%),linear-gradient(rgba(106,44,110,.35) 50%,transparent 50%);background-size:60px 60px}
+.txt{padding:0 40px 60px 130px}
+.brand{display:flex;align-items:center;gap:16px;font:700 38px 'Atkinson Hyperlegible';color:#B3121B;margin-bottom:34px}.brand img{width:72px;height:72px;border-radius:18px}
+h1{font-family:Fraunces,serif;font-weight:800;font-size:92px;line-height:1.03;letter-spacing:-.02em}h1 em{font-style:normal;color:#B3121B}
+p{font-size:38px;color:#5E4A42;margin-top:26px;line-height:1.35}
+.tab{position:relative;z-index:2;width:900px;height:900px;background:#1d1714;border-radius:56px;padding:22px;box-shadow:0 40px 90px rgba(60,25,10,.3);margin-bottom:40px}
+.tab img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:36px;display:block}
+</style></head><body><div class="ging"></div>
+<div class="txt"><div class="brand"><img src="../fb/recipearl-icon.webp" alt="">Recipearl</div><h1 id="h"></h1><p id="s"></p></div>
+<div class="tab"><img id="i" alt=""></div>
+<script>const q=new URLSearchParams(location.search);h.innerHTML=q.get('h');s.textContent=q.get('s');i.src='img/'+q.get('img')</script>
+</body></html>
