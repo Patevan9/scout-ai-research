@@ -9,7 +9,8 @@ Website and app roadmaps are independent. Stability first, cost control second, 
 - **Privacy policy corrections:** full before/after prepared Dec 4 (draft branch privacy-corrections, 9 changes, one file); revision 2 prepared (support-email wording, own-systems sentence, Billing "not yet verified"); drafted (8 sentences: "anonymous", "never/only", phone-to-phone transfer,
   Google Play Billing diagnostics). Awaiting separate approval. PRIORITY, to keep website, policy and Play Data Safety consistent.
 - **Stage 1: PUBLISHED Dec 4, 2026** (site commit d68737d; rollback = revert d68737d, previous cb83792): new headline, plum strip, icons, 3 feature cards, compact privacy box, SEO + og-recipearl.jpg, dark-mode link contrast fixed.
-- **Privacy policy corrections rev 2:** approved; committed locally on branch privacy-corrections (5570762), NOT published; waits for App Claude confirmation.
+- **Privacy policy corrections rev 2: PUBLISHED Dec 5, 2026** after App Claude's no-conflict confirmation (covers 0.35.2-beta1). Site commit 5161532; rollback = revert 5161532 (previous d68737d).
+- **Next policy update needed when 0.35.x reaches testers/public:** add Share Recipe / Copy Recipe Text (notes off by default, ratings never included) and receiving photos from the Share menu; separate review.
 - **Stage 2 (C3): next and final major improvement before public launch;** waiting for Patrick's images (checklist sent Dec 4).
 - ~~Stage 1 REQUIRED accessibility fix (recorded Dec 4, 2026):** dark-mode red link in the Recipearl privacy box is 4.2:1; must reach at least 4.5:1 (proposed #f07a80 = 5.8:1).
 - **Stage 1 (basic SEO):** approved to prepare only. Title: "Recipearl Recipe Manager for Android | Save Recipes".
@@ -38,7 +39,7 @@ Never describe them on the website or in the policy as available until they are 
 
 ## Outstanding
 - Play Console: confirm 0.31.1-beta1 review finished; Data Safety declares ML Kit (device/other IDs, diagnostics) and Billing diagnostics.
-- Exact Google Play Billing Library diagnostics: unverified.
+- Exact Google Play Billing Library diagnostics: STILL UNVERIFIED (outstanding investigation; disclosure kept in the policy as 'not yet verified').
 - Dark-mode contrast: red privacy link in the Recipearl privacy box is 4.2:1 (fix proposed for Stage 1).
 - Homepage ClearBG section says "No tracking" (not part of Stage 0; ClearBG is a separate app, review separately if wanted).
 - TalkBack check on Patrick's phone.
