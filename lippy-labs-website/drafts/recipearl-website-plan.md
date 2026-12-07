@@ -49,3 +49,10 @@ Never describe them on the website or in the policy as available until they are 
 - Dark-mode contrast: red privacy link in the Recipearl privacy box is 4.2:1 (fix proposed for Stage 1).
 - Homepage ClearBG section says "No tracking" (not part of Stage 0; ClearBG is a separate app, review separately if wanted).
 - TalkBack check on Patrick's phone.
+
+## Rename to Lippy Tech Labs (published Dec 7, 2026)
+- Website-wide: name "Lippy Tech Labs", support email lippytechlabs@gmail.com, new gear logo (assets/labs-logo.png, favicons). Commits 0fe5dda + 4e026c8 on main; rollback = revert both.
+- Unchanged on purpose: domain lippyroboticslabs.com, Play package IDs com.lippyrobotics.*, app-ads.txt.
+- Privacy policies (Recipearl, ClearBG) "Last updated" set to December 7, 2026.
+- Stage 2 draft branch stage2-c3 also updated (commit 0b3d706); still on hold.
+- Patrick's manual steps: Gmail forwarding old -> new, vacation responder moved to new Gmail, Play Console developer name/email, Stripe business name/support email, in-app emails (each app's own Claude, next update).

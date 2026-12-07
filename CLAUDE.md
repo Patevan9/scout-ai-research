@@ -170,7 +170,7 @@ capability level.
 
 ## Permanent rule: GitHub Actions cost control (approved by Patrick, Nov 29, 2026)
 
-Applies to every Lippy Robotics Labs project and every Claude session.
+Applies to every Lippy Tech Labs project (renamed from Lippy Robotics Labs on Dec 7, 2026) and every Claude session.
 Priority order: **Stability first. Cost control second. New features third.**
 
 All projects must stay inside GitHub's free Actions allowance (2,000 minutes a
