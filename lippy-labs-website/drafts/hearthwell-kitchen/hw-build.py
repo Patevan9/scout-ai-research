@@ -152,7 +152,7 @@ def recipe_page(r, other):
           <button class="btn btn-line" type="button" data-share>{I_SHARE}<span>Share</span></button>
         </div>
       </div>
-      <img src="{im['sq']}" alt="" width="200" height="200" loading="lazy">
+      <img src="{im['sq']}" alt="" width="600" height="600" loading="lazy">
     </div>
     <div class="facts">{facts}</div>
     <div class="rbody">
