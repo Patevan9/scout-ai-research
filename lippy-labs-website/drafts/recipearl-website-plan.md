@@ -58,3 +58,5 @@ Never describe them on the website or in the policy as available until they are 
 - Patrick's manual steps: Gmail forwarding old -> new, vacation responder moved to new Gmail, Play Console developer name/email, Stripe business name/support email, in-app emails (each app's own Claude, next update).
 - Dec 9, 2026: rename finished on the other sites. Tolliver site (Patevan9/lippyrobotics.github.io, 6be4881: name, email, embedded logo, privacy date Dec 8). Rollabop site (Patevan9/rollabop-website, 9a779d2: name, supportEmail, privacy lastUpdated 2026-12-08). Homepage Tolliver link (06bf869). Tolliver "Get Help" form uses Formspree form mqevwnjl; destination email is set in Patrick's Formspree account (he changes it). Pre-existing small-phone sideways scroll on several Tolliver pages and CAPTRAZE (not caused by rename, left alone).
 - ClearBG Installer 1.1.3 published Dec 7 (bd9ec51); 1.1.2 backup in scratchpad.
+
+- Dec 9, 2026: Tolliver support form fix published (lippyrobotics.github.io main bd30dd1): auto-scroll to "Message sent", button shows "Message sent ✓", empty email error box hidden, high-contrast success box. Live file hash verified.
