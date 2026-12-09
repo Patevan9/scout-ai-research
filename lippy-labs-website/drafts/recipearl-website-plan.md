@@ -61,3 +61,4 @@ Never describe them on the website or in the policy as available until they are 
 
 - Dec 9, 2026: Tolliver support form fix published (lippyrobotics.github.io main bd30dd1): auto-scroll to "Message sent", button shows "Message sent ✓", empty email error box hidden, high-contrast success box. Live file hash verified.
 - Dec 9, 2026: CAPTRAZE page overhaul published (patevan9.github.io main 11fb1ff): early-testing status, Beacons/Energy Grid/Overdrive/Reactor, 6 modes (all planned; Map Hub long-term), Play Your Way features, roadmap at Early testing. Kept 18+ gate, Crater Junction, Map Hub, no pay-to-win. Removed weapons list and fighter roster. Homepage card updated. Live hashes verified; app-ads.txt unchanged.
+- Dec 9, 2026: CAPTRAZE roadmap ticks made solid bright green (main c608465). Live verified.
