@@ -67,3 +67,5 @@ Never describe them on the website or in the policy as available until they are 
 - Dec 10, 2026: Home page Google site name published (main 799611c): WebSite JSON-LD name "Lippy Tech Labs" with alternateName old name; Organization alternateName "Lippy Robotics Labs". Patrick to Request indexing in Search Console.
 - Dec 10, 2026: CAPTRAZE 18+ age gate REMOVED (main 40a380e). Not an adults-only game: expected rating Teen/Mature (IARC at release), arcade blood optional, Clean default, offline only, no chat. Wording "Expected rating: Teen/Mature. Arcade blood can be switched off." on CAPTRAZE hero, rule 04 "Clear about content", homepage card and Explore list. CAPTRAZE page still noindex (Patrick to decide).
 - Dec 10, 2026: CAPTRAZE mobile polish published (main 328a2e3): dark scrim behind hero text on <=860px, section scroll-margin-top 84px. Live verified.
+
+- Dec 10, 2026: CAPTRAZE key art and official icon PUBLISHED (patevan9.github.io main 791fbe3). Page hero is now the 1024x500 key art (title kept for screen readers), homepage card uses it, official icon is the favicon and homepage icons. Live hashes verified; app-ads.txt unchanged.
