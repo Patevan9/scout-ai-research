@@ -183,3 +183,7 @@ capability level.
 
 Patevan / Patevan AI Research
 Copyright © 2026 Patrick Evan Lippy. All rights reserved.
+
+## Permanent robot integration safety boundary (owner-directed 2026-12-09)
+
+Read and follow [AGENTS.md](AGENTS.md) before any robotics or embodiment work. Tolliver must remain a removable software guest: never erase or replace factory OS/firmware, dismantle hardware, bypass safety systems, or use unsupported installation methods. Preserve existing project priorities, memory architecture and approval gates. Simulation first; no hardware integration or purchase is authorized by this note.
